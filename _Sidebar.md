@@ -6,3 +6,4 @@
     * Soldiers
   * Resources
   * Mechanics
+  * Concepts
