@@ -6,4 +6,4 @@
     * Soldiers
   * Resources
   * Mechanics
-  * Concepts
+  * [Concepts](https://github.com/HoeenCoder/Cities.io/wiki/Concepts)
