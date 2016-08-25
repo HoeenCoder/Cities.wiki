@@ -2,7 +2,7 @@
   * [Home Page](https://github.com/HoeenCoder/Cities.io/wiki)
   * Cities
     * Tents
-    * Workers
+    * [Workers](https://github.com/HoeenCoder/Cities.io/wiki/Workers)
     * Soldiers
   * Resources
   * Mechanics
