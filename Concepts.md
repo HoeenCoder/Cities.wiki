@@ -1,6 +1,6 @@
 # Concepts
 
-All the concepts and ideas for Cities.io are stored here. This page is used as a kind of archive, storing information for reference.
+All the concepts and ideas for Cities are stored here. This page is used as a kind of archive, storing information for reference.
 
 ---
 
