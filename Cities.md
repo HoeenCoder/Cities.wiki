@@ -20,3 +20,8 @@ Your city can be traveling or stationary. There are many differences between the
 * Have all their workers and soldiers active
 
 More details are coming soon.
+---
+### Also see:
+[Tents](https://github.com/HoeenCoder/Cities/wiki/Tents)
+[Workers](https://github.com/HoeenCoder/Cities/wiki/Workers)
+Soldiers
