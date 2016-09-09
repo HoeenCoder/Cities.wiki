@@ -4,7 +4,7 @@ All the concepts and ideas for Cities are stored here. This page is used as a ki
 
 ---
 
-[Concept Art and information for Cities](http://imgur.com/a/YTgis)
+[Concept Art and information for Cities](http://imgur.com/a/YTgis) (Outdated)
 
 ---
 
